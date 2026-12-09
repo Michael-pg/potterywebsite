@@ -16,7 +16,7 @@ export default function Home({ products, gallery, path }) {
             <h1 className="hero-title">Handmade Ceramics,<br />crafted with intention.</h1>
             <p className="hero-updated">
               <span>Last updated</span><br />
-              <span>October 2026</span>
+              <span>December 2026</span>
             </p>
           </div>
         </div>
@@ -30,7 +30,7 @@ export default function Home({ products, gallery, path }) {
             </div>
             <div className="hero-note">
               <p className="hero-note-body">
-                I make functional pottery in a studio in Cambridge. Everything is wheel-thrown, glaze-fired, and food-safe. No two pieces are exactly the same, but they're all built for daily use. I'm open to commissions and can always run another batch of something you've seen before. If you have an idea in mind, send me a message; I'm happy to talk through sizing, glazes, or timeline.
+                I make functional pottery, now based in Western Massachusetts. Everything is wheel-thrown, glaze-fired, and food-safe. No two pieces are exactly the same, but they're all built for daily use. I'm open to commissions and can always run another batch of something you've seen before. If you have an idea in mind, send me a message; I'm happy to talk through sizing, glazes, or timeline. Pickup is in Western Mass, and I can ship anywhere for a fee.
               </p>
             </div>
           </div>

@@ -21,7 +21,7 @@ Thanks,
 I'd like to buy the ${title} ($${price}).
 ${pageUrl}
 
-Pickup in Massachusetts or shipping?
+Pickup in Western Mass, or shipping (fee applies)?
 If shipping, my ZIP code is:
 
 Thanks,
@@ -79,7 +79,7 @@ export default function ProductModal({ product, onClose }) {
             ) : (
               <>
                 <p>There's no checkout here. Send an inquiry and I'll reply to sort out payment and delivery with you directly.</p>
-                <p><strong>Pickup</strong> is available around Massachusetts. <strong>Shipping</strong> isn't included in the price; costs are calculated once I know where it's headed.</p>
+                <p><strong>Pickup</strong> is in Western Massachusetts. <strong>Shipping</strong> is available for a fee, which I'll quote once I know where it's headed.</p>
               </>
             )}
           </div>
